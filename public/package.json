@@ -1,0 +1,30 @@
+{
+  "name": "cely-chat-app",
+  "version": "1.0.0",
+  "description": "A WhatsApp-like real-time chat application built with Node.js, Express, and Socket.io",
+  "main": "cely-server.js",
+  "scripts": {
+    "start": "node cely-server.js",
+    "dev": "nodemon cely-server.js"
+  },
+  "keywords": [
+    "chat",
+    "messaging",
+    "socket.io",
+    "real-time",
+    "whatsapp"
+  ],
+  "author": "Amanya Crescent",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "http": "^0.0.1-security"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
